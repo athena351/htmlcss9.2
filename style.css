@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("https://static.wixstatic.com/media/e72fe7_7c9865f3ce0e4a3b8bc4df76bdcba368~mv2.jpg/v1/fill/w_640,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/e72fe7_7c9865f3ce0e4a3b8bc4df76bdcba368~mv2.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 100vh;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  /* background-color: skyblue; */
+  width: 100%;
+  /* min-height: 100vh; */
+  height: 80vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  /* overflow: hidden; */
+  background-color: white;
+  margin-top: 50px;
+}
+
+.left {
+  /* background-color: beige; */
+  width: 50%;
+  height: 100%;
+  padding: 20px;
+  padding-left: 350px;
+  padding-right: 100px;
+  padding-top: 100px;
+}
+
+h1 {
+  padding: 20px 0px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 50px;
+}
+
+.line {
+  width: 40px;
+  height: 3px;
+  background-color: black;
+}
+
+.paragraph {
+  padding: 20px 0px;
+  font-family: Muli, sans-serif;
+  font-size: 16px;
+  color: rgb(129, 128, 128);
+  letter-spacing: 1px;
+}
+
+.right {
+  /* background-color: bisque; */
+  width: 50%;
+  height: 100%;
+  background-image: url("https://static.wixstatic.com/media/ea71bb_e7959a5be116482b9727a9be900d2d35~mv2_d_5454_3840_s_4_2.jpg/v1/fill/w_1298,h_1432,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ea71bb_e7959a5be116482b9727a9be900d2d35~mv2_d_5454_3840_s_4_2.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+.btn1 {
+  background-color: black;
+  color: white;
+  padding: 7px 20px;
+  font-size: 17px;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.btn1:hover {
+  background-color: white;
+  color: black;
+}
+
+.btn2 {
+  background-color: white;
+  color: black;
+  padding: 7px 20px;
+  font-size: 17px;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.btn2:hover {
+  background-color: black;
+  color: white;
+}
+
+.button {
+  padding: 70px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+section {
+  /* background-color: bisque; */
+  width: 100%;
+  /* height: 70vh; */
+  margin: 100px 0px;
+  padding: 50px 200px;
+}
+
+.line2 {
+  background-color: black;
+  width: 40px;
+  height: 3px;
+  margin-bottom: 50px;
+  margin-left: 175px;
+}
+
+h2 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 50px;
+  margin-left: 170px;
+}
+
+.x {
+  /* background-color: antiquewhite; */
+  display: flex;
+  flex-direction: row;
+  margin: 50px 0px;
+  justify-content: center;
+  gap: 30px;
+}
+
+.box {
+  border: 7px solid black;
+  padding: 30px 0px;
+  text-align: center;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+
+h3 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  letter-spacing: 3px;
+  font-size: 22px;
+}
+
+.nth {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: rgb(74, 72, 72);
+  padding: 20px;
+  letter-spacing: 1px;
+}
+
+.line3 {
+  background-color: black;
+  width: 240px;
+  height: 2px;
+  margin: auto;
+}
+
+.th {
+  font-family: "Courier New", Courier, monospace;
+  padding: 30px;
+}
+
+.sbtns {
+  background-color: black;
+  color: rgba(255, 255, 255, 0.724);
+  padding: 10px 30px;
+  margin-top: 50px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 15px;
+}
+
+.sbtns:hover {
+  text-decoration: underline;
+}
+
+.sbtn {
+  background-color: black;
+  color: rgba(255, 255, 255, 0.724);
+  padding: 10px 45px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 15px;
+  display: block;
+  margin: auto;
+}
+
+.sbtn:hover {
+  background-color: white;
+  color: black;
+}
