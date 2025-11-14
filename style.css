@@ -20,23 +20,26 @@ main {
   /* background-color: skyblue; */
   width: 100%;
   /* min-height: 100vh; */
-  height: 80vh;
+  min-height: 70vh;
   padding: 20px;
   display: flex;
   flex-direction: row;
-  /* overflow: hidden; */
   background-color: white;
   margin-top: 50px;
+  /* flex-wrap: wrap; */
 }
 
 .left {
-  /* background-color: beige; */
-  width: 50%;
+  width: 40%;
   height: 100%;
-  padding: 20px;
-  padding-left: 350px;
-  padding-right: 100px;
-  padding-top: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 100px;
+  margin-left: 300px;
+  margin-top: 80px;
+  gap: 30px;
 }
 
 h1 {
@@ -62,10 +65,11 @@ h1 {
 .right {
   /* background-color: bisque; */
   width: 50%;
-  height: 100%;
+  height: 90vh;
   background-image: url("https://static.wixstatic.com/media/ea71bb_e7959a5be116482b9727a9be900d2d35~mv2_d_5454_3840_s_4_2.jpg/v1/fill/w_1298,h_1432,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ea71bb_e7959a5be116482b9727a9be900d2d35~mv2_d_5454_3840_s_4_2.jpg");
   background-position: center;
   background-size: cover;
+  background-repeat: no-repeat;
 }
 
 .btn1 {
@@ -197,4 +201,142 @@ h3 {
 .sbtn:hover {
   background-color: white;
   color: black;
+}
+
+footer {
+  background-color: rgb(84, 181, 190);
+  display: flex;
+  gap: 20px;
+  padding: 20px 400px;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.contact {
+  /* background-color: antiquewhite; */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 60px;
+  text-align: left;
+  padding: 30px;
+  width: 50%;
+  /* flex-grow: 1; */
+}
+
+.register {
+  /* background-color: beige; */
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  width: 50%;
+  gap: 23px;
+  margin-top: 60px;
+  /* flex-grow: 1; */
+}
+
+.linel {
+  background-color: black;
+  width: 40px;
+  height: 3px;
+}
+
+.up {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.social a {
+  color: black;
+}
+
+.wix {
+  color: rgb(51, 50, 50);
+}
+
+.social {
+  font-size: 21px;
+  display: flex;
+  gap: 17px;
+}
+
+footer p {
+  color: rgb(51, 50, 50);
+  font-family: "Courier New", Courier, monospace;
+}
+
+.bxs {
+  display: flex;
+  /* justify-content: center;
+  align-items: center; */
+  gap: 10px;
+}
+
+.bxs input {
+  background-color: rgb(84, 181, 190);
+  height: 40px;
+}
+
+.l {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 50%;
+}
+
+.r {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 50%;
+}
+
+.register input {
+  background-color: rgb(84, 181, 190);
+  height: 40px;
+  border: 2px solid black;
+  padding-left: 10px;
+}
+
+.register input:nth-child(7) {
+  /* height: 100px; */
+  padding: 70px;
+}
+
+footer button {
+  background-color: black;
+  color: rgb(207, 204, 204);
+  padding: 12px 70px;
+  display: flex;
+  align-self: flex-end;
+  margin-top: 15px;
+}
+
+footer button:hover {
+  background-color: white;
+  color: black;
+}
+
+.register label {
+  color: rgb(48, 47, 47);
+}
+
+footer input:focus {
+  outline: none;
+}
+
+.chat {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+}
+
+.chatbtn {
+  gap: 10px;
+  font-size: 18px;
+  padding: 13px 25px;
+  background-color: black;
+  color: white;
 }
